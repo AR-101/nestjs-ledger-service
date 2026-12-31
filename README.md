@@ -1,5 +1,7 @@
 # ledger-service
 
+[![CI](https://github.com/AR-101/nestjs-ledger-service/actions/workflows/ci.yml/badge.svg)](https://github.com/AR-101/nestjs-ledger-service/actions/workflows/ci.yml)
+
 A small double-entry ledger API: accounts, deposits, transfers between accounts, and full or partial refunds. Built with **NestJS**, **TypeScript** and **PostgreSQL**.
 
 I built this to work through NestJS properly (modules, guards, DI, validation, testing) on a problem where correctness is visible: money that has to add up.
